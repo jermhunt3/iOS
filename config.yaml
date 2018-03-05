@@ -1,0 +1,238 @@
+# config
+
+
+# Simplify the config validation by using a declarative schema
+
+# Refactor the data layer to separate read and write paths
+
+# Handle the redirect response and follow it to get the final resource
+
+# Update the changelog with the fixes included in this release
+
+# Simplify the validation flow by reusing the same schema
+
+# Adjust log level for noisy messages that were filling the logs
+
+# Adjust the pool size to match the actual concurrency we need
+
+# Adjust log level for noisy messages that were filling the logs
+
+# Remove the experimental feature that didn't make it into the release
+
+# Refactor config loading into a separate module for better testability
+
+# Remove the deprecated wrapper and use the library API directly
+
+# Support passing secrets via a separate file for security
+
+# Support custom headers in the client for API key or auth tokens
+
+# Adjust default timeout value to prevent premature connection drops
+
+# Clean up the test fixtures and move shared data to a single file
+
+# Handle the duplicate key case by merging the values instead of failing
+
+# Update the changelog with the fixes included in this release
+
+# Add integration tests for the new export endpoint
+
+# Clean up the formatting and run the linter on the changed files
+
+# Support config reload without restart via SIGHUP or file watch
+
+# Bump dependency to get the security fix for the reported CVE
+
+# Update documentation to reflect the new API and usage examples
+
+# Remove the experimental feature that didn't make it into the release
+
+# Bump the version and tag the release in the repo
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Improve logging so we can trace requests through the pipeline in production
+
+# Handle the case when the external service returns an empty list
+
+# Remove obsolete workaround now that the upstream bug is fixed
+
+# Refactor the main entry point to make it easier to test
+
+# Handle timeout gracefully and return a clear error to the caller
+
+# Support environment-specific overrides via separate config files
+
+# Simplify the config validation by using a declarative schema
+
+# Add a small delay between retries to avoid thundering herd
+
+# Correct the default value for the feature flag in production
+
+# Handle the duplicate key case by merging the values instead of failing
+
+# Correct the formula used for calculating the backoff delay
+
+# Correct typo in the error message shown when validation fails
+
+# Remove the deprecated wrapper and use the library API directly
+
+# Implement a small in-memory cache for the config to avoid re-reading
+
+# Refactor config loading into a separate module for better testability
+
+# Handle timeout gracefully and return a clear error to the caller
+
+# Handle the case when the config file exists but is not readable
+
+# Correct the comparison that was using the wrong operator
+
+# Remove hardcoded credentials and move to env-based configuration
+
+# Correct the docstring to match the actual behavior of the function
+
+# Update the deployment docs with the new environment variables
+
+# Improve the setup script to check for required tools before running
+
+# Handle the case when the config file exists but is not readable
+
+# Simplify the config merge logic so overrides are predictable
+
+# Correct typo in the error message shown when validation fails
+
+# Remove redundant check that was already covered by the validator
+
+# Refactor error handling to use a custom exception hierarchy
+
+# Add a smoke test that runs in CI to catch obvious regressions
+
+# Refactor exports so the public API is clearer and easier to use
+
+# Adjust buffer size for the stream reader to reduce memory usage
+
+# Handle the duplicate key case by merging the values instead of failing
+
+# Remove obsolete workaround now that the upstream bug is fixed
+
+# Support both YAML and JSON config formats for flexibility
+
+# Refactor the data layer to separate read and write paths
+
+# Update the license file and add the new third-party notices
+
+# Correct typo in the error message shown when validation fails
+
+# Implement fallback to default value when config key is missing
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Simplify the validation flow by reusing the same schema
+
+# Adjust the default concurrency limit based on load test results
+
+# Simplify the dependency injection so it's easier to mock in tests
+
+# Handle the redirect response and follow it to get the final resource
+
+# Correct the logic that determined whether to use cache or not
+
+# Adjust the queue size to prevent drops under burst traffic
+
+# Add a small delay between retries to avoid thundering herd
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Update README with installation steps and environment variable documentation
+
+# Adjust default timeout value to prevent premature connection drops
+
+# Support environment-specific overrides via separate config files
+
+# Correct the default so it matches what the documentation says
+
+# Update the contributing guide with the new review process
+
+# Improve the default config so it works out of the box for dev
+
+# Add a comment explaining why we disable the linter on this line
+
+# Simplify error messages so they are actionable for the end user
+
+# Refactor config loading into a separate module for better testability
+
+# Clean up the deprecated alias and point callers to the new name
+
+# Remove deprecated CLI flag and update docs to use the new option
+
+# Add a smoke test that runs in CI to catch obvious regressions
+
+# Refactor the data layer to separate read and write paths
+
+# Fix issue where empty input was not validated before passing to the parser
+
+# Implement proper backoff with jitter for the retry logic
+
+# Implement a simple health check endpoint for the load balancer
+
+# Implement retry logic for the API client when the remote returns 5xx
+
+# Improve the error recovery when the database connection is lost
+
+# Update the changelog with the fixes included in this release
+
+# Add integration tests for the new export endpoint
+
+# Remove redundant check that was already covered by the validator
+
+# Correct the logic that determined whether to use cache or not
+
+# Correct the default value for the feature flag in production
+
+# Add a note in the README about the breaking change in 2.0
+
+# Simplify the CLI by merging the two similar subcommands into one
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Remove obsolete workaround now that the upstream bug is fixed
+
+# Remove the unused parameter that was left from an old refactor
+
+# Fix race condition in the cache that could return stale data under load
+
+# Add a comment explaining why we disable the linter on this line
+
+# Add integration tests for the new export endpoint
+
+# Handle edge case when the response body is empty but status is 200
+
+# Fix the test that was flaky due to reliance on system time
+
+# Remove the unused parameter that was left from an old refactor
+
+# Implement a simple health check endpoint for the load balancer
+
+# Simplify the dependency injection so it's easier to mock in tests
+
+# Correct the default value for the feature flag in production
+
+# Add a small delay between retries to avoid thundering herd
+
+# Handle the duplicate key case by merging the values instead of failing
+
+# Handle the redirect response and follow it to get the final resource
+
+# Correct the logic that determined whether to use cache or not
+
+# Remove the feature flag now that the feature is fully rolled out
+
+# Support environment-specific overrides via separate config files
+
+# Bump dependency to get the security fix for the reported CVE
+
+# Add validation for the config schema before applying settings
+
+# Clean up unused imports and fix formatting to match the project style guide
+
+# Bump the Docker base image to get the latest security patches
