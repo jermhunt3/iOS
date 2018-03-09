@@ -236,3 +236,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Bump the Docker base image to get the latest security patches
+
+# Implement proper backoff with jitter for the retry logic
