@@ -252,3 +252,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Adjust timeout and retry settings based on production observations
+
+# Fix the ordering of middleware so auth runs before the handler

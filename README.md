@@ -441,3 +441,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Adjust the batch size to reduce memory usage on large inputs
 
 - Correct the docstring to match the actual behavior of the function
+
+- Correct the default so it matches what the documentation says
