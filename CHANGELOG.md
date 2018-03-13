@@ -420,3 +420,6 @@
 
 ## 2018-03-09
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2018-03-13
+- Fix the memory leak in the long-running worker process

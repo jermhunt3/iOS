@@ -447,3 +447,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Implement proper cleanup of resources when the process receives SIGTERM
 
 - Update the example config with all available options and comments
+
+- Simplify the auth flow by using a single token source
