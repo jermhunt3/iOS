@@ -278,3 +278,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Support passing secrets via a separate file for security
+
+# Fix the memory leak in the long-running worker process

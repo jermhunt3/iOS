@@ -242,3 +242,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Handle connection reset by the peer without crashing the worker
+
+# Simplify the config merge logic so overrides are predictable
