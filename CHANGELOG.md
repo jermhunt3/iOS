@@ -423,3 +423,6 @@
 
 ## 2018-03-13
 - Fix the memory leak in the long-running worker process
+
+## 2018-03-21
+- Improve logging so we can trace requests through the pipeline in production
