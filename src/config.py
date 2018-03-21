@@ -246,3 +246,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Support both YAML and JSON config formats for flexibility
+
+# Support both relative and absolute paths for the config file
