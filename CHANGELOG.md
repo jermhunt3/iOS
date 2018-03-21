@@ -426,3 +426,6 @@
 
 ## 2018-03-21
 - Improve logging so we can trace requests through the pipeline in production
+
+## 2018-03-21
+- Simplify the validation flow by reusing the same schema
