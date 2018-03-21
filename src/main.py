@@ -280,3 +280,5 @@
 # Support passing secrets via a separate file for security
 
 # Fix the memory leak in the long-running worker process
+
+# Fix incorrect type hint that was causing mypy to fail in CI

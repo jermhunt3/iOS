@@ -254,3 +254,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Simplify the build script by using the same steps for dev and prod
