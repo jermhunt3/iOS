@@ -248,3 +248,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Support both relative and absolute paths for the config file
+
+# Remove the temporary debug endpoint before the release

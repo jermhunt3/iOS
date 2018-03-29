@@ -240,3 +240,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Improve the default config so it works out of the box for dev
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
