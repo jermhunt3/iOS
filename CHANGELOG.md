@@ -438,3 +438,6 @@
 
 ## 2018-04-06
 - Refactor the helper to accept an optional callback for progress
+
+## 2018-04-06
+- Refactor the parser to use a proper state machine instead of regex
