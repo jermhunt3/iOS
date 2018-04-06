@@ -435,3 +435,6 @@
 
 ## 2018-04-06
 - Clean up the commented-out code that was left from debugging
+
+## 2018-04-06
+- Refactor the helper to accept an optional callback for progress
