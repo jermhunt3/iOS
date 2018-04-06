@@ -260,3 +260,5 @@
 # Support environment-specific overrides via separate config files
 
 # Support environment-specific overrides via separate config files
+
+# Add a smoke test that runs in CI to catch obvious regressions

@@ -432,3 +432,6 @@
 
 ## 2018-03-29
 - Correct the default value for the feature flag in production
+
+## 2018-04-06
+- Clean up the commented-out code that was left from debugging
