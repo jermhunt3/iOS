@@ -284,3 +284,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Bump the tool version and update the pre-commit hook config
+
+# Remove redundant check that was already covered by the validator
