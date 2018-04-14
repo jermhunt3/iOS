@@ -451,3 +451,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Simplify the auth flow by using a single token source
 
 - Support loading config from multiple files with later overriding earlier
+
+- Bump the tool version and update the pre-commit hook config

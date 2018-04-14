@@ -246,3 +246,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Update the API docs with the new query parameters and examples
+
+# Simplify the config validation by using a declarative schema
