@@ -441,3 +441,6 @@
 
 ## 2018-04-06
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2018-04-14
+- Adjust buffer size for the stream reader to reduce memory usage
