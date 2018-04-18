@@ -444,3 +444,6 @@
 
 ## 2018-04-14
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2018-04-18
+- Handle the case when the external service returns an empty list

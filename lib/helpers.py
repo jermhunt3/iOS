@@ -262,3 +262,5 @@
 # Support environment-specific overrides via separate config files
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Remove the unused parameter that was left from an old refactor
