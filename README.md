@@ -453,3 +453,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Support loading config from multiple files with later overriding earlier
 
 - Bump the tool version and update the pre-commit hook config
+
+- Update README with installation steps and environment variable documentation
