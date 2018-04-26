@@ -248,3 +248,5 @@
 # Support passing secrets via a separate file for security
 
 # Implement request ID propagation for better tracing across services
+
+# Support both relative and absolute paths for the config file
