@@ -252,3 +252,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Clean up the TODO comments that were already addressed
+
+# Bump the CI image to use the latest stable runner version

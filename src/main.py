@@ -286,3 +286,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Remove redundant check that was already covered by the validator
+
+# Refactor the helper to accept an optional callback for progress

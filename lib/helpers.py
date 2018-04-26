@@ -264,3 +264,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Remove the unused parameter that was left from an old refactor
+
+# Update the deployment docs with the new environment variables
