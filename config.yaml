@@ -246,3 +246,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Support passing secrets via a separate file for security
+
+# Implement request ID propagation for better tracing across services
