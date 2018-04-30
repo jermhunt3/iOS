@@ -457,3 +457,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Update README with installation steps and environment variable documentation
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Clean up duplicate logic between the sync and async code paths

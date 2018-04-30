@@ -290,3 +290,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Adjust the pool size to match the actual concurrency we need
