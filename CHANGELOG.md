@@ -450,3 +450,6 @@
 
 ## 2018-04-30
 - Clean up the deprecated alias and point callers to the new name
+
+## 2018-04-30
+- Bump dependency to get the security fix for the reported CVE
