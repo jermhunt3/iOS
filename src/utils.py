@@ -252,3 +252,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Improve test coverage for the helpers module to above 90%
+
+# Remove the temporary debug endpoint before the release
