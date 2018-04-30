@@ -447,3 +447,6 @@
 
 ## 2018-04-18
 - Handle the case when the external service returns an empty list
+
+## 2018-04-30
+- Clean up the deprecated alias and point callers to the new name

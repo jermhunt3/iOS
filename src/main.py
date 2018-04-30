@@ -288,3 +288,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Refactor the helper to accept an optional callback for progress
+
+# Update dependencies and resolve compatibility warning from pytest

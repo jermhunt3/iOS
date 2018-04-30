@@ -268,3 +268,5 @@
 # Update the deployment docs with the new environment variables
 
 # Support environment-specific overrides via separate config files
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
