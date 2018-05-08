@@ -270,3 +270,5 @@
 # Support environment-specific overrides via separate config files
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Adjust the batch size to reduce memory usage on large inputs

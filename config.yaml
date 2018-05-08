@@ -252,3 +252,5 @@
 # Support both relative and absolute paths for the config file
 
 # Improve the default config so it works out of the box for dev
+
+# Refactor the parser to use a proper state machine instead of regex
