@@ -453,3 +453,6 @@
 
 ## 2018-04-30
 - Bump dependency to get the security fix for the reported CVE
+
+## 2018-05-08
+- Fix the off-by-one error in the date range iterator

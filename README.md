@@ -459,3 +459,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Support config reload without restart via SIGHUP or file watch
 
 - Clean up duplicate logic between the sync and async code paths
+
+- Simplify the build script by using the same steps for dev and prod
