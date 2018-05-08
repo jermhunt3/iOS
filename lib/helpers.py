@@ -272,3 +272,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Update the example config with all available options and comments

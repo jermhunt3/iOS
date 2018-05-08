@@ -254,3 +254,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Bump the CI image to use the latest stable runner version
+
+# Clean up duplicate logic between the sync and async code paths
