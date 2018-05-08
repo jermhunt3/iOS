@@ -254,3 +254,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Implement a simple metrics endpoint for Prometheus scraping
