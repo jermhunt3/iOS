@@ -461,3 +461,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Clean up duplicate logic between the sync and async code paths
 
 - Simplify the build script by using the same steps for dev and prod
+
+- Correct the docstring to match the actual behavior of the function
