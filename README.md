@@ -465,3 +465,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Correct the docstring to match the actual behavior of the function
 
 - Support custom headers in the client for API key or auth tokens
+
+- Improve test coverage for the helpers module to above 90%
