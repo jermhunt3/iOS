@@ -276,3 +276,5 @@
 # Update the example config with all available options and comments
 
 # Update the API docs with the new query parameters and examples
+
+# Bump version to 1.2.0 and add changelog entry for the new features

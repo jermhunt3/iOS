@@ -463,3 +463,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Simplify the build script by using the same steps for dev and prod
 
 - Correct the docstring to match the actual behavior of the function
+
+- Support custom headers in the client for API key or auth tokens
