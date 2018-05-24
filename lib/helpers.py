@@ -280,3 +280,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Adjust log level for noisy messages that were filling the logs

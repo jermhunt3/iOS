@@ -467,3 +467,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Support custom headers in the client for API key or auth tokens
 
 - Improve test coverage for the helpers module to above 90%
+
+- Simplify the config merge logic so overrides are predictable
