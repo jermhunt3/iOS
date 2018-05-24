@@ -278,3 +278,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Clean up the deprecated alias and point callers to the new name
