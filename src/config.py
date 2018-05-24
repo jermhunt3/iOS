@@ -256,3 +256,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Update the deployment docs with the new environment variables
