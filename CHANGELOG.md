@@ -456,3 +456,6 @@
 
 ## 2018-05-08
 - Fix the off-by-one error in the date range iterator
+
+## 2018-05-24
+- Improve test coverage for the helpers module to above 90%

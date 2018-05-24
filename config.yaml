@@ -256,3 +256,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Bump the library version and pin the dependency in requirements
