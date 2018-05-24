@@ -459,3 +459,6 @@
 
 ## 2018-05-24
 - Improve test coverage for the helpers module to above 90%
+
+## 2018-05-24
+- Handle the redirect response and follow it to get the final resource

@@ -282,3 +282,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Fix race condition in the cache that could return stale data under load
