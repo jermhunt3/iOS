@@ -284,3 +284,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Fix race condition in the cache that could return stale data under load
+
+# Simplify the build script by using the same steps for dev and prod
