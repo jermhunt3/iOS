@@ -469,3 +469,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Improve test coverage for the helpers module to above 90%
 
 - Simplify the config merge logic so overrides are predictable
+
+- Update the changelog with the fixes included in this release
