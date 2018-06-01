@@ -294,3 +294,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Refactor the main entry point to make it easier to test
