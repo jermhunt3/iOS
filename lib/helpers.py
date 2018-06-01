@@ -286,3 +286,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Refactor exports so the public API is clearer and easier to use

@@ -260,3 +260,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Handle the case when the config file exists but is not readable
