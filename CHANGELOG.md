@@ -462,3 +462,6 @@
 
 ## 2018-05-24
 - Handle the redirect response and follow it to get the final resource
+
+## 2018-06-13
+- Refactor utils to use a single source of truth for default values

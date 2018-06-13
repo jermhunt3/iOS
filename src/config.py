@@ -262,3 +262,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Bump dependency to get the security fix for the reported CVE
