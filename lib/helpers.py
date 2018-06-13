@@ -292,3 +292,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Adjust the default concurrency limit based on load test results
+
+# Fix the encoding issue when reading config files with non-ASCII
