@@ -473,3 +473,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Update the changelog with the fixes included in this release
 
 - Handle the case when the config file exists but is not readable
+
+- Remove the feature flag now that the feature is fully rolled out
