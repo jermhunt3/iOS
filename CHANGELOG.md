@@ -468,3 +468,6 @@
 
 ## 2018-06-13
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2018-06-21
+- Add integration test that covers the full flow from request to response

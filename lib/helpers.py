@@ -296,3 +296,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Refactor the client to use async context manager for the session
+
+# Support config reload without restart via SIGHUP or file watch
