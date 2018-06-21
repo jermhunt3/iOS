@@ -266,3 +266,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Adjust the default concurrency limit based on load test results
+
+# Handle the redirect response and follow it to get the final resource
