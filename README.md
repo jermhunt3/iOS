@@ -475,3 +475,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Handle the case when the config file exists but is not readable
 
 - Remove the feature flag now that the feature is fully rolled out
+
+- Support both YAML and JSON config formats for flexibility
