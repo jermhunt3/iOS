@@ -471,3 +471,6 @@
 
 ## 2018-06-21
 - Add integration test that covers the full flow from request to response
+
+## 2018-06-25
+- Correct the default path used when no config file is specified
