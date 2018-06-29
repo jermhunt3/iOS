@@ -474,3 +474,6 @@
 
 ## 2018-06-25
 - Correct the default path used when no config file is specified
+
+## 2018-06-29
+- Support optional config file path via env var for easier deployment

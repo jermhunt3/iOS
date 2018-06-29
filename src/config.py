@@ -268,3 +268,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Handle the redirect response and follow it to get the final resource
+
+# Adjust default timeout value to prevent premature connection drops
