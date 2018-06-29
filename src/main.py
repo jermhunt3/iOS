@@ -296,3 +296,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Refactor the main entry point to make it easier to test
+
+# Clean up the deprecated alias and point callers to the new name

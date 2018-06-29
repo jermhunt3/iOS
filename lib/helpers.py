@@ -298,3 +298,5 @@
 # Refactor the client to use async context manager for the session
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Add a comment explaining why we disable the linter on this line
