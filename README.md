@@ -477,3 +477,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Remove the feature flag now that the feature is fully rolled out
 
 - Support both YAML and JSON config formats for flexibility
+
+- Refactor the data layer to separate read and write paths

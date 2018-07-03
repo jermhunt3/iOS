@@ -270,3 +270,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Update the deployment docs with the new environment variables
