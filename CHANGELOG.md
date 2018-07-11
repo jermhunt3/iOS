@@ -477,3 +477,6 @@
 
 ## 2018-06-29
 - Support optional config file path via env var for easier deployment
+
+## 2018-07-11
+- Refactor the parser to use a proper state machine instead of regex
