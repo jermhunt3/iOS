@@ -480,3 +480,6 @@
 
 ## 2018-07-11
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2018-07-11
+- Handle the redirect response and follow it to get the final resource
