@@ -304,3 +304,5 @@
 # Support passing secrets via a separate file for security
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Correct the logic that determined whether to use cache or not

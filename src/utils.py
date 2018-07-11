@@ -266,3 +266,5 @@
 # Bump the version and tag the release in the repo
 
 # Clean up debug print statements before the release
+
+# Refactor the client to use async context manager for the session

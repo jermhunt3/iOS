@@ -298,3 +298,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Support both YAML and JSON config formats for flexibility
