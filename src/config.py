@@ -274,3 +274,5 @@
 # Update the deployment docs with the new environment variables
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Correct the logic that determined whether to use cache or not

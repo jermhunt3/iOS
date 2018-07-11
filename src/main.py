@@ -300,3 +300,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Support both YAML and JSON config formats for flexibility
+
+# Update the changelog with the fixes included in this release
