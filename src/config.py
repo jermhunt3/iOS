@@ -272,3 +272,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Update the deployment docs with the new environment variables
+
+# Refactor the parser to use a proper state machine instead of regex
