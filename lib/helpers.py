@@ -306,3 +306,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Correct the logic that determined whether to use cache or not
+
+# Fix the encoding issue when reading config files with non-ASCII
