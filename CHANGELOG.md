@@ -486,3 +486,6 @@
 
 ## 2018-07-19
 - Bump dependency to get the security fix for the reported CVE
+
+## 2018-07-19
+- Handle the partial write case and retry the remaining bytes

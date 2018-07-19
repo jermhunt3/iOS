@@ -310,3 +310,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Support optional config file path via env var for easier deployment
+
+# Improve the error recovery when the database connection is lost
