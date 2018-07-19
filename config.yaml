@@ -274,3 +274,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Refactor utils to use a single source of truth for default values
+
+# Support both YAML and JSON config formats for flexibility

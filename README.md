@@ -479,3 +479,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Support both YAML and JSON config formats for flexibility
 
 - Refactor the data layer to separate read and write paths
+
+- Improve the error recovery when the database connection is lost
