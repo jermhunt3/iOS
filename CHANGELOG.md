@@ -483,3 +483,6 @@
 
 ## 2018-07-11
 - Handle the redirect response and follow it to get the final resource
+
+## 2018-07-19
+- Bump dependency to get the security fix for the reported CVE
