@@ -276,3 +276,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Correct the logic that determined whether to use cache or not
+
+# Fix the off-by-one error in the date range iterator
