@@ -492,3 +492,6 @@
 
 ## 2018-07-23
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2018-07-23
+- Refactor utils to use a single source of truth for default values
