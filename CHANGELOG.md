@@ -489,3 +489,6 @@
 
 ## 2018-07-19
 - Handle the partial write case and retry the remaining bytes
+
+## 2018-07-23
+- Implement proper cleanup of resources when the process receives SIGTERM
