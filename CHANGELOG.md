@@ -495,3 +495,6 @@
 
 ## 2018-07-23
 - Refactor utils to use a single source of truth for default values
+
+## 2018-07-23
+- Clean up debug print statements before the release
