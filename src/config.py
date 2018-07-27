@@ -278,3 +278,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Fix the off-by-one error in the date range iterator
+
+# Simplify the build script by using the same steps for dev and prod
