@@ -304,3 +304,5 @@
 # Update the changelog with the fixes included in this release
 
 # Add a comment explaining why we disable the linter on this line
+
+# Correct the default value for the feature flag in production
