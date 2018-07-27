@@ -314,3 +314,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Add integration test that covers the full flow from request to response
+
+# Improve the startup time by lazy-loading the heavy modules

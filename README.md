@@ -483,3 +483,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Improve the error recovery when the database connection is lost
 
 - Simplify the config validation by using a declarative schema
+
+- Update the contributing guide with the new review process
