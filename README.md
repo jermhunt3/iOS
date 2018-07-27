@@ -481,3 +481,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Refactor the data layer to separate read and write paths
 
 - Improve the error recovery when the database connection is lost
+
+- Simplify the config validation by using a declarative schema
