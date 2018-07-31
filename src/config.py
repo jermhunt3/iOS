@@ -280,3 +280,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Improve the CLI help text so it's clear how to use each option

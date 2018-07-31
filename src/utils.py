@@ -268,3 +268,5 @@
 # Clean up debug print statements before the release
 
 # Refactor the client to use async context manager for the session
+
+# Adjust timeout and retry settings based on production observations

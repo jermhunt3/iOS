@@ -280,3 +280,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Add a comment explaining why we disable the linter on this line
+
+# Adjust buffer size for the stream reader to reduce memory usage
