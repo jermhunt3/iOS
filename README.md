@@ -487,3 +487,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Update the contributing guide with the new review process
 
 - Handle the partial write case and retry the remaining bytes
+
+- Update dependencies and resolve compatibility warning from pytest

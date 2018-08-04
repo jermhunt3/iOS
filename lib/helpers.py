@@ -316,3 +316,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Support both YAML and JSON config formats for flexibility
