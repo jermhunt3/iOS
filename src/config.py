@@ -282,3 +282,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Fix issue where empty input was not validated before passing to the parser
