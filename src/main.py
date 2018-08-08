@@ -306,3 +306,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Correct the default value for the feature flag in production
+
+# Add a small delay between retries to avoid thundering herd
