@@ -489,3 +489,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Handle the partial write case and retry the remaining bytes
 
 - Update dependencies and resolve compatibility warning from pytest
+
+- Correct the timestamp format to use ISO 8601 for consistency
