@@ -284,3 +284,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Handle connection reset by the peer without crashing the worker
