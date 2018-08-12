@@ -318,3 +318,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Support both YAML and JSON config formats for flexibility
+
+# Correct the timestamp format to use ISO 8601 for consistency

@@ -270,3 +270,5 @@
 # Refactor the client to use async context manager for the session
 
 # Adjust timeout and retry settings based on production observations
+
+# Update the changelog with the fixes included in this release
