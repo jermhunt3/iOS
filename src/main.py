@@ -308,3 +308,5 @@
 # Correct the default value for the feature flag in production
 
 # Add a small delay between retries to avoid thundering herd
+
+# Update the example config with all available options and comments
