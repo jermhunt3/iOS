@@ -320,3 +320,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Fix issue where empty input was not validated before passing to the parser

@@ -491,3 +491,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Update dependencies and resolve compatibility warning from pytest
 
 - Correct the timestamp format to use ISO 8601 for consistency
+
+- Adjust the queue size to prevent drops under burst traffic
