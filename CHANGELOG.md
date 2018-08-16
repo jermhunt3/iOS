@@ -498,3 +498,6 @@
 
 ## 2018-07-23
 - Clean up debug print statements before the release
+
+## 2018-08-16
+- Adjust timeout and retry settings based on production observations
