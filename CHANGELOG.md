@@ -501,3 +501,6 @@
 
 ## 2018-08-16
 - Adjust timeout and retry settings based on production observations
+
+## 2018-08-20
+- Refactor the main entry point to make it easier to test
