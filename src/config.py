@@ -288,3 +288,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Handle connection reset by the peer without crashing the worker
