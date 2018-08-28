@@ -324,3 +324,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Bump the tool version and update the pre-commit hook config
