@@ -326,3 +326,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Bump the tool version and update the pre-commit hook config
+
+# Handle the partial write case and retry the remaining bytes
