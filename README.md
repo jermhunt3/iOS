@@ -495,3 +495,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Adjust the queue size to prevent drops under burst traffic
 
 - Simplify the dependency injection so it's easier to mock in tests
+
+- Support both relative and absolute paths for the config file

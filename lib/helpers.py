@@ -328,3 +328,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Handle the partial write case and retry the remaining bytes
+
+# Implement retry logic for the API client when the remote returns 5xx
