@@ -298,3 +298,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Adjust buffer size for the stream reader to reduce memory usage

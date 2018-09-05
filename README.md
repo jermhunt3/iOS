@@ -497,3 +497,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Simplify the dependency injection so it's easier to mock in tests
 
 - Support both relative and absolute paths for the config file
+
+- Implement a simple health check endpoint for the load balancer
