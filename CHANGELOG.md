@@ -504,3 +504,6 @@
 
 ## 2018-08-20
 - Refactor the main entry point to make it easier to test
+
+## 2018-09-05
+- Bump minimum Python version to 3.10 and update type hints accordingly

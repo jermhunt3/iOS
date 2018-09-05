@@ -296,3 +296,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Fix incorrect type hint that was causing mypy to fail in CI
