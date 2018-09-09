@@ -334,3 +334,5 @@
 # Update the deployment docs with the new environment variables
 
 # Refactor config loading into a separate module for better testability
+
+# Improve logging so we can trace requests through the pipeline in production
