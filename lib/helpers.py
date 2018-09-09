@@ -330,3 +330,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Update the deployment docs with the new environment variables
