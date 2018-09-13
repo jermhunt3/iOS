@@ -499,3 +499,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Support both relative and absolute paths for the config file
 
 - Implement a simple health check endpoint for the load balancer
+
+- Update the example config with all available options and comments

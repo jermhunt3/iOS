@@ -278,3 +278,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Improve the default config so it works out of the box for dev
