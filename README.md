@@ -503,3 +503,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Update the example config with all available options and comments
 
 - Implement a small in-memory cache for the config to avoid re-reading
+
+- Support both YAML and JSON config formats for flexibility
