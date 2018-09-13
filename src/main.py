@@ -312,3 +312,5 @@
 # Update the example config with all available options and comments
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Update the contributing guide with the new review process
