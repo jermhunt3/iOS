@@ -314,3 +314,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Update the contributing guide with the new review process
+
+# Remove obsolete workaround now that the upstream bug is fixed
