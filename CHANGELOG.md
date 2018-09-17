@@ -507,3 +507,6 @@
 
 ## 2018-09-05
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+## 2018-09-17
+- Simplify error messages so they are actionable for the end user
