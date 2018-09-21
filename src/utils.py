@@ -282,3 +282,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Improve the setup script to check for required tools before running
+
+# Fix issue where empty input was not validated before passing to the parser

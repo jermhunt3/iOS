@@ -304,3 +304,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Improve performance by caching the result of the expensive lookup

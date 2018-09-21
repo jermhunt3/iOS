@@ -510,3 +510,6 @@
 
 ## 2018-09-17
 - Simplify error messages so they are actionable for the end user
+
+## 2018-09-21
+- Fix race condition in the cache that could return stale data under load
