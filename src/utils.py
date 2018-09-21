@@ -280,3 +280,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Improve the default config so it works out of the box for dev
+
+# Improve the setup script to check for required tools before running
