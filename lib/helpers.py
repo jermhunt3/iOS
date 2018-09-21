@@ -338,3 +338,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Simplify the dependency injection so it's easier to mock in tests

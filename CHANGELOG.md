@@ -513,3 +513,6 @@
 
 ## 2018-09-21
 - Fix race condition in the cache that could return stale data under load
+
+## 2018-09-21
+- Fix the ordering of middleware so auth runs before the handler
