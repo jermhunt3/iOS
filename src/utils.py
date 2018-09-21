@@ -284,3 +284,5 @@
 # Improve the setup script to check for required tools before running
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Bump the CI image to use the latest stable runner version
