@@ -340,3 +340,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Bump the library version and pin the dependency in requirements
