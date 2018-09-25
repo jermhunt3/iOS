@@ -509,3 +509,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Refactor utils to use a single source of truth for default values
 
 - Implement a simple health check endpoint for the load balancer
+
+- Add a smoke test that runs in CI to catch obvious regressions
