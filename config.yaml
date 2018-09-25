@@ -290,3 +290,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Add a unit test for the edge case when the list is empty
+
+# Correct the comparison that was using the wrong operator

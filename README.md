@@ -507,3 +507,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Support both YAML and JSON config formats for flexibility
 
 - Refactor utils to use a single source of truth for default values
+
+- Implement a simple health check endpoint for the load balancer
