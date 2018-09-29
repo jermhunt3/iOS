@@ -318,3 +318,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Handle the duplicate key case by merging the values instead of failing
