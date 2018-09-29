@@ -519,3 +519,6 @@
 
 ## 2018-09-29
 - Bump the CI image to use the latest stable runner version
+
+## 2018-09-29
+- Fix the off-by-one error in the date range iterator

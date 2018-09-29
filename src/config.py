@@ -306,3 +306,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Improve performance by caching the result of the expensive lookup
+
+# Handle edge case when the response body is empty but status is 200

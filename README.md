@@ -511,3 +511,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Implement a simple health check endpoint for the load balancer
 
 - Add a smoke test that runs in CI to catch obvious regressions
+
+- Update the changelog with the fixes included in this release
