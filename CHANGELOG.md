@@ -516,3 +516,6 @@
 
 ## 2018-09-21
 - Fix the ordering of middleware so auth runs before the handler
+
+## 2018-09-29
+- Bump the CI image to use the latest stable runner version
