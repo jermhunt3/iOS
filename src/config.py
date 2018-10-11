@@ -308,3 +308,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Handle edge case when the response body is empty but status is 200
+
+# Bump version to 1.2.0 and add changelog entry for the new features
