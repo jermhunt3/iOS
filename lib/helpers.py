@@ -346,3 +346,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Bump the Docker base image to get the latest security patches
+
+# Implement a small in-memory cache for the config to avoid re-reading
