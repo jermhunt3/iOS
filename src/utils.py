@@ -294,3 +294,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Implement proper backoff with jitter for the retry logic
+
+# Bump version to 1.2.0 and add changelog entry for the new features

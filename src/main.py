@@ -320,3 +320,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Clean up unused imports and fix formatting to match the project style guide
