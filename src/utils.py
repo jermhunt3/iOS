@@ -296,3 +296,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Fix bug where the parser would hang on malformed input

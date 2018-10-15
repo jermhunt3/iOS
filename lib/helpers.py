@@ -352,3 +352,5 @@
 # Add validation for the config schema before applying settings
 
 # Update the contributing guide with the new review process
+
+# Correct the formula used for calculating the backoff delay
