@@ -513,3 +513,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Add a smoke test that runs in CI to catch obvious regressions
 
 - Update the changelog with the fixes included in this release
+
+- Remove redundant check that was already covered by the validator
