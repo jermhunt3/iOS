@@ -525,3 +525,6 @@
 
 ## 2018-10-15
 - Simplify the config merge logic so overrides are predictable
+
+## 2018-10-15
+- Refactor the client to use async context manager for the session

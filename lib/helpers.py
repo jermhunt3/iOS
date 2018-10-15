@@ -350,3 +350,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Add validation for the config schema before applying settings
+
+# Update the contributing guide with the new review process
