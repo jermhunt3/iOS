@@ -531,3 +531,6 @@
 
 ## 2018-10-15
 - Support passing secrets via a separate file for security
+
+## 2018-10-15
+- Remove the deprecated wrapper and use the library API directly

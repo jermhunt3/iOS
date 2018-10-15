@@ -354,3 +354,5 @@
 # Update the contributing guide with the new review process
 
 # Correct the formula used for calculating the backoff delay
+
+# Implement fallback to default value when config key is missing
