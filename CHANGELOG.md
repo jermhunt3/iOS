@@ -522,3 +522,6 @@
 
 ## 2018-09-29
 - Fix the off-by-one error in the date range iterator
+
+## 2018-10-15
+- Simplify the config merge logic so overrides are predictable
