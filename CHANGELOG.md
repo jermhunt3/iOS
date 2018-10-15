@@ -528,3 +528,6 @@
 
 ## 2018-10-15
 - Refactor the client to use async context manager for the session
+
+## 2018-10-15
+- Support passing secrets via a separate file for security
