@@ -515,3 +515,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Update the changelog with the fixes included in this release
 
 - Remove redundant check that was already covered by the validator
+
+- Add integration test that covers the full flow from request to response
