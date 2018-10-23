@@ -358,3 +358,5 @@
 # Implement fallback to default value when config key is missing
 
 # Implement request ID propagation for better tracing across services
+
+# Simplify the config validation by using a declarative schema

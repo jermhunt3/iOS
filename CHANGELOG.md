@@ -534,3 +534,6 @@
 
 ## 2018-10-15
 - Remove the deprecated wrapper and use the library API directly
+
+## 2018-10-23
+- Update documentation to reflect the new API and usage examples

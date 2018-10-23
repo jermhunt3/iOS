@@ -517,3 +517,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Remove redundant check that was already covered by the validator
 
 - Add integration test that covers the full flow from request to response
+
+- Simplify error messages so they are actionable for the end user
