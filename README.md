@@ -519,3 +519,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Add integration test that covers the full flow from request to response
 
 - Simplify error messages so they are actionable for the end user
+
+- Correct the comparison that was using the wrong operator
