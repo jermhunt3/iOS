@@ -362,3 +362,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Add integration test that covers the full flow from request to response
+
+# Remove hardcoded credentials and move to env-based configuration

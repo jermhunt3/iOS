@@ -300,3 +300,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Add validation for the config schema before applying settings
+
+# Improve the default config so it works out of the box for dev
