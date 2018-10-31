@@ -322,3 +322,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Update the deployment docs with the new environment variables
