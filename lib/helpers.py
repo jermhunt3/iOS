@@ -360,3 +360,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Simplify the config validation by using a declarative schema
+
+# Add integration test that covers the full flow from request to response

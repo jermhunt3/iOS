@@ -298,3 +298,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Correct the formula used for calculating the backoff delay
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
