@@ -364,3 +364,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Correct the default path used when no config file is specified

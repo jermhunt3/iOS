@@ -318,3 +318,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Simplify the build script by using the same steps for dev and prod

@@ -302,3 +302,5 @@
 # Add validation for the config schema before applying settings
 
 # Improve the default config so it works out of the box for dev
+
+# Implement a simple metrics endpoint for Prometheus scraping
