@@ -368,3 +368,5 @@
 # Correct the default path used when no config file is specified
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Clean up the deprecated alias and point callers to the new name

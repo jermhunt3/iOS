@@ -537,3 +537,6 @@
 
 ## 2018-10-23
 - Update documentation to reflect the new API and usage examples
+
+## 2018-11-12
+- Update dependencies and resolve compatibility warning from pytest
