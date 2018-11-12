@@ -304,3 +304,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Clean up leftover code from the previous implementation
