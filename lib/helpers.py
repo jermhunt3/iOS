@@ -366,3 +366,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Correct the default path used when no config file is specified
+
+# Simplify the main loop by extracting request handling into a dedicated function

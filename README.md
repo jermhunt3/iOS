@@ -521,3 +521,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Simplify error messages so they are actionable for the end user
 
 - Correct the comparison that was using the wrong operator
+
+- Clean up the deprecated alias and point callers to the new name
