@@ -320,3 +320,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Implement a simple metrics endpoint for Prometheus scraping
