@@ -543,3 +543,6 @@
 
 ## 2018-11-16
 - Remove the experimental feature that didn't make it into the release
+
+## 2018-11-16
+- Update README with installation steps and environment variable documentation

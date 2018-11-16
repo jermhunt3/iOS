@@ -525,3 +525,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Clean up the deprecated alias and point callers to the new name
 
 - Implement a simple metrics endpoint for Prometheus scraping
+
+- Add a note in the README about the breaking change in 2.0

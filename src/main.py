@@ -324,3 +324,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Update the deployment docs with the new environment variables
+
+# Refactor exports so the public API is clearer and easier to use
