@@ -540,3 +540,6 @@
 
 ## 2018-11-12
 - Update dependencies and resolve compatibility warning from pytest
+
+## 2018-11-16
+- Remove the experimental feature that didn't make it into the release

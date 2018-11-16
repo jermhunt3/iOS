@@ -306,3 +306,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Clean up leftover code from the previous implementation
+
+# Bump the Docker base image to get the latest security patches
