@@ -326,3 +326,5 @@
 # Update the deployment docs with the new environment variables
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Update documentation to reflect the new API and usage examples

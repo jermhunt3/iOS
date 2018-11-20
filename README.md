@@ -527,3 +527,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Implement a simple metrics endpoint for Prometheus scraping
 
 - Add a note in the README about the breaking change in 2.0
+
+- Update dependencies and resolve compatibility warning from pytest
