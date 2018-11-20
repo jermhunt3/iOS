@@ -322,3 +322,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Implement a simple health check endpoint for the load balancer
