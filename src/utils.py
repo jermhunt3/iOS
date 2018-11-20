@@ -308,3 +308,5 @@
 # Clean up leftover code from the previous implementation
 
 # Bump the Docker base image to get the latest security patches
+
+# Update the deployment docs with the new environment variables

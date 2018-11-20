@@ -546,3 +546,6 @@
 
 ## 2018-11-16
 - Update README with installation steps and environment variable documentation
+
+## 2018-11-20
+- Implement proper backoff with jitter for the retry logic
