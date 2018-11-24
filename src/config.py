@@ -324,3 +324,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Implement a simple health check endpoint for the load balancer
+
+# Handle edge case when the response body is empty but status is 200
