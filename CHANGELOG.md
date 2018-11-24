@@ -549,3 +549,6 @@
 
 ## 2018-11-20
 - Implement proper backoff with jitter for the retry logic
+
+## 2018-11-24
+- Remove the temporary debug endpoint before the release
