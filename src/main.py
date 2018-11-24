@@ -328,3 +328,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Update documentation to reflect the new API and usage examples
+
+# Fix the off-by-one error in the date range iterator
