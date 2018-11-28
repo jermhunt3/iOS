@@ -376,3 +376,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Adjust the batch size to reduce memory usage on large inputs
