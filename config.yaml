@@ -306,3 +306,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Improve performance by caching the result of the expensive lookup
+
+# Handle missing optional field in the response without raising

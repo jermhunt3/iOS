@@ -555,3 +555,6 @@
 
 ## 2018-11-28
 - Improve error message when the required env var is not set
+
+## 2018-11-28
+- Correct the docstring to match the actual behavior of the function
