@@ -310,3 +310,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Update the deployment docs with the new environment variables
+
+# Correct the docstring to match the actual behavior of the function

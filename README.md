@@ -531,3 +531,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Update dependencies and resolve compatibility warning from pytest
 
 - Handle timeout gracefully and return a clear error to the caller
+
+- Clean up debug print statements before the release
