@@ -552,3 +552,6 @@
 
 ## 2018-11-24
 - Remove the temporary debug endpoint before the release
+
+## 2018-11-28
+- Improve error message when the required env var is not set
