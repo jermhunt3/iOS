@@ -330,3 +330,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Fix the off-by-one error in the date range iterator
+
+# Adjust timeout and retry settings based on production observations
