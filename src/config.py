@@ -328,3 +328,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Improve the setup script to check for required tools before running
+
+# Correct the comparison that was using the wrong operator

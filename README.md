@@ -533,3 +533,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Handle timeout gracefully and return a clear error to the caller
 
 - Clean up debug print statements before the release
+
+- Clean up leftover code from the previous implementation
