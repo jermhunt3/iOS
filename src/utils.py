@@ -316,3 +316,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Fix the encoding issue when reading config files with non-ASCII

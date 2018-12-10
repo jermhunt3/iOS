@@ -558,3 +558,6 @@
 
 ## 2018-11-28
 - Correct the docstring to match the actual behavior of the function
+
+## 2018-12-10
+- Fix the encoding issue when reading config files with non-ASCII
