@@ -312,3 +312,5 @@
 # Update the deployment docs with the new environment variables
 
 # Correct the docstring to match the actual behavior of the function
+
+# Adjust log level for noisy messages that were filling the logs
