@@ -308,3 +308,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Handle missing optional field in the response without raising
+
+# Support both relative and absolute paths for the config file

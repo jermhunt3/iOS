@@ -535,3 +535,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Clean up debug print statements before the release
 
 - Clean up leftover code from the previous implementation
+
+- Correct the default path used when no config file is specified
