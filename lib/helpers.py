@@ -382,3 +382,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Correct the logic that determined whether to use cache or not
+
+# Clean up the deprecated alias and point callers to the new name
