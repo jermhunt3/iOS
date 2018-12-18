@@ -561,3 +561,6 @@
 
 ## 2018-12-10
 - Fix the encoding issue when reading config files with non-ASCII
+
+## 2018-12-18
+- Correct typo in the error message shown when validation fails
