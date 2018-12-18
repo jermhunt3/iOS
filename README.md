@@ -537,3 +537,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Clean up leftover code from the previous implementation
 
 - Correct the default path used when no config file is specified
+
+- Adjust default timeout value to prevent premature connection drops
