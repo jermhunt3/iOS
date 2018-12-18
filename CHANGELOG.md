@@ -564,3 +564,6 @@
 
 ## 2018-12-18
 - Correct typo in the error message shown when validation fails
+
+## 2018-12-18
+- Add validation for the config schema before applying settings
