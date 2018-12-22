@@ -386,3 +386,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Support loading config from multiple files with later overriding earlier
