@@ -567,3 +567,6 @@
 
 ## 2018-12-18
 - Add validation for the config schema before applying settings
+
+## 2018-12-22
+- Remove the temporary debug endpoint before the release
