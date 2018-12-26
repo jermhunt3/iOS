@@ -312,3 +312,5 @@
 # Support both relative and absolute paths for the config file
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Clean up unused imports and fix formatting to match the project style guide

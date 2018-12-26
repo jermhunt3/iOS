@@ -570,3 +570,6 @@
 
 ## 2018-12-22
 - Remove the temporary debug endpoint before the release
+
+## 2018-12-26
+- Remove redundant check that was already covered by the validator
