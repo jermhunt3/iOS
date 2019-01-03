@@ -541,3 +541,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Adjust default timeout value to prevent premature connection drops
 
 - Fix the ordering of middleware so auth runs before the handler
+
+- Handle timeout gracefully and return a clear error to the caller
