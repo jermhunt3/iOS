@@ -390,3 +390,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Handle the case when the external service returns an empty list
