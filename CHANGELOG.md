@@ -573,3 +573,6 @@
 
 ## 2018-12-26
 - Remove redundant check that was already covered by the validator
+
+## 2019-01-07
+- Clean up the formatting and run the linter on the changed files

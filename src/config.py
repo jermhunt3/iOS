@@ -332,3 +332,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Implement a simple health check endpoint for the load balancer
+
+# Implement retry logic for the API client when the remote returns 5xx
