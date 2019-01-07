@@ -334,3 +334,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Refactor config loading into a separate module for better testability
