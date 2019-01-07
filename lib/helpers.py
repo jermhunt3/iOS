@@ -388,3 +388,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Support loading config from multiple files with later overriding earlier
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
