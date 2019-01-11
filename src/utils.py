@@ -320,3 +320,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Remove hardcoded credentials and move to env-based configuration
