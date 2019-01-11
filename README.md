@@ -545,3 +545,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Handle timeout gracefully and return a clear error to the caller
 
 - Simplify the CLI by merging the two similar subcommands into one
+
+- Implement proper cleanup of resources when the process receives SIGTERM

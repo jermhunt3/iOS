@@ -576,3 +576,6 @@
 
 ## 2019-01-07
 - Clean up the formatting and run the linter on the changed files
+
+## 2019-01-11
+- Update the example config with all available options and comments
