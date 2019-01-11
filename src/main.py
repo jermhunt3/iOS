@@ -340,3 +340,5 @@
 # Clean up leftover code from the previous implementation
 
 # Implement proper backoff with jitter for the retry logic
+
+# Simplify the auth flow by using a single token source

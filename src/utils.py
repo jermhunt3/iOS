@@ -322,3 +322,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Improve the setup script to check for required tools before running
