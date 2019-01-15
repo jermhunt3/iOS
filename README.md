@@ -547,3 +547,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Simplify the CLI by merging the two similar subcommands into one
 
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+- Improve test coverage for the helpers module to above 90%
