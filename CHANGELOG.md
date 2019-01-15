@@ -579,3 +579,6 @@
 
 ## 2019-01-11
 - Update the example config with all available options and comments
+
+## 2019-01-15
+- Improve the startup time by lazy-loading the heavy modules
