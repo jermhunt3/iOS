@@ -549,3 +549,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Implement proper cleanup of resources when the process receives SIGTERM
 
 - Improve test coverage for the helpers module to above 90%
+
+- Update the contributing guide with the new review process

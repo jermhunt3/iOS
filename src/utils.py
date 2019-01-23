@@ -324,3 +324,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Improve the setup script to check for required tools before running
+
+# Support passing secrets via a separate file for security
