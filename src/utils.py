@@ -326,3 +326,5 @@
 # Improve the setup script to check for required tools before running
 
 # Support passing secrets via a separate file for security
+
+# Handle the case when the config file exists but is not readable
