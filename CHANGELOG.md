@@ -582,3 +582,6 @@
 
 ## 2019-01-15
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2019-01-31
+- Adjust default timeout value to prevent premature connection drops
