@@ -585,3 +585,6 @@
 
 ## 2019-01-31
 - Adjust default timeout value to prevent premature connection drops
+
+## 2019-01-31
+- Correct the logic that determined whether to use cache or not
