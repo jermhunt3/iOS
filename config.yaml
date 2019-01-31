@@ -322,3 +322,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Remove redundant check that was already covered by the validator
+
+# Bump the library version and pin the dependency in requirements

@@ -588,3 +588,6 @@
 
 ## 2019-01-31
 - Correct the logic that determined whether to use cache or not
+
+## 2019-01-31
+- Clean up duplicate logic between the sync and async code paths
