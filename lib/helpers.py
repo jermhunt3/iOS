@@ -392,3 +392,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Handle the case when the external service returns an empty list
+
+# Fix the ordering of middleware so auth runs before the handler
