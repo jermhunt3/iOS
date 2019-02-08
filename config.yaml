@@ -324,3 +324,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Bump the library version and pin the dependency in requirements
+
+# Handle the redirect response and follow it to get the final resource
