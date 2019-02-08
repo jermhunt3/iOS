@@ -328,3 +328,5 @@
 # Support passing secrets via a separate file for security
 
 # Handle the case when the config file exists but is not readable
+
+# Correct typo in the error message shown when validation fails

@@ -591,3 +591,6 @@
 
 ## 2019-01-31
 - Clean up duplicate logic between the sync and async code paths
+
+## 2019-02-08
+- Refactor the helper to accept an optional callback for progress
