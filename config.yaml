@@ -328,3 +328,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Fix the memory leak in the long-running worker process
+
+# Implement a simple health check endpoint for the load balancer

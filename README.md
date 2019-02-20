@@ -553,3 +553,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Update the contributing guide with the new review process
 
 - Support both YAML and JSON config formats for flexibility
+
+- Fix the off-by-one error in the date range iterator

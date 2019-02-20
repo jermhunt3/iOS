@@ -348,3 +348,5 @@
 # Clean up debug print statements before the release
 
 # Clean up debug print statements before the release
+
+# Remove the temporary debug endpoint before the release
