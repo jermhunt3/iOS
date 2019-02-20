@@ -332,3 +332,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Handle the case when the external service returns an empty list
