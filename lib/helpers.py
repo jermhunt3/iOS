@@ -394,3 +394,5 @@
 # Handle the case when the external service returns an empty list
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Fix the encoding issue when reading config files with non-ASCII
