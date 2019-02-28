@@ -594,3 +594,6 @@
 
 ## 2019-02-08
 - Refactor the helper to accept an optional callback for progress
+
+## 2019-02-28
+- Support loading config from multiple files with later overriding earlier
