@@ -600,3 +600,6 @@
 
 ## 2019-02-28
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2019-02-28
+- Handle connection reset by the peer without crashing the worker
