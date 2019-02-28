@@ -597,3 +597,6 @@
 
 ## 2019-02-28
 - Support loading config from multiple files with later overriding earlier
+
+## 2019-02-28
+- Implement proper cleanup of resources when the process receives SIGTERM

@@ -352,3 +352,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Update README with installation steps and environment variable documentation
+
+# Add validation for the config schema before applying settings
