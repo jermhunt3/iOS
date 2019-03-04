@@ -344,3 +344,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Handle the redirect response and follow it to get the final resource
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
