@@ -557,3 +557,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Fix the off-by-one error in the date range iterator
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Implement proper cleanup of resources when the process receives SIGTERM

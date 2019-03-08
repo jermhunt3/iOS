@@ -336,3 +336,5 @@
 # Handle the case when the external service returns an empty list
 
 # Implement proper backoff with jitter for the retry logic
+
+# Adjust the queue size to prevent drops under burst traffic
