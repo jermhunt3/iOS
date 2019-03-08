@@ -334,3 +334,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Bump the version and tag the release in the repo
+
+# Remove obsolete workaround now that the upstream bug is fixed
