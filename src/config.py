@@ -348,3 +348,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Handle connection reset by the peer without crashing the worker
