@@ -358,3 +358,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Improve the default config so it works out of the box for dev
