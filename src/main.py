@@ -354,3 +354,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Add validation for the config schema before applying settings
+
+# Clean up the deprecated alias and point callers to the new name

@@ -398,3 +398,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Implement fallback to default value when config key is missing
+
+# Update the API docs with the new query parameters and examples
