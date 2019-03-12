@@ -356,3 +356,5 @@
 # Add validation for the config schema before applying settings
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Add a smoke test that runs in CI to catch obvious regressions
