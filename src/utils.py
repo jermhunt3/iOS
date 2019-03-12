@@ -338,3 +338,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Refactor the data layer to separate read and write paths

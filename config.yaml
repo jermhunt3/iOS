@@ -338,3 +338,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Simplify the config merge logic so overrides are predictable
+
+# Implement proper cleanup of resources when the process receives SIGTERM
