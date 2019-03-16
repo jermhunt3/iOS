@@ -340,3 +340,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Refactor config loading into a separate module for better testability

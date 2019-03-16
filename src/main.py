@@ -360,3 +360,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Improve the default config so it works out of the box for dev
+
+# Update the API docs with the new query parameters and examples
