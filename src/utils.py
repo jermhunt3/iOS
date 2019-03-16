@@ -342,3 +342,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Add a note in the README about the breaking change in 2.0
