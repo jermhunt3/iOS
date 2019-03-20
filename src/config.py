@@ -350,3 +350,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Handle connection reset by the peer without crashing the worker
+
+# Fix bug where the parser would hang on malformed input

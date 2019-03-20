@@ -362,3 +362,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Update the API docs with the new query parameters and examples
+
+# Correct the timestamp format to use ISO 8601 for consistency
