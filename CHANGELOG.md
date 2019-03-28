@@ -603,3 +603,6 @@
 
 ## 2019-02-28
 - Handle connection reset by the peer without crashing the worker
+
+## 2019-03-28
+- Correct the logic that determined whether to use cache or not

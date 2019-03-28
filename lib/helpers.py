@@ -400,3 +400,5 @@
 # Implement fallback to default value when config key is missing
 
 # Update the API docs with the new query parameters and examples
+
+# Clean up the formatting and run the linter on the changed files
