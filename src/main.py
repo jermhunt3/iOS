@@ -366,3 +366,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Support environment-specific overrides via separate config files
+
+# Update the deployment docs with the new environment variables

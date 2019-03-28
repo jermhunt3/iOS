@@ -402,3 +402,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Clean up the formatting and run the linter on the changed files
+
+# Fix incorrect type hint that was causing mypy to fail in CI
