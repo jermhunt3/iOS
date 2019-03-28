@@ -344,3 +344,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Support environment-specific overrides via separate config files
+
+# Add integration test that covers the full flow from request to response
