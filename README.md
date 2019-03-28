@@ -561,3 +561,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Implement proper cleanup of resources when the process receives SIGTERM
 
 - Correct the timestamp format to use ISO 8601 for consistency
+
+- Support loading config from multiple files with later overriding earlier
