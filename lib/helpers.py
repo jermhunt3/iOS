@@ -404,3 +404,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Update the license file and add the new third-party notices

@@ -352,3 +352,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Fix bug where the parser would hang on malformed input
+
+# Fix the encoding issue when reading config files with non-ASCII
