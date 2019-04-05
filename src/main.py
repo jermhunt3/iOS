@@ -368,3 +368,5 @@
 # Support environment-specific overrides via separate config files
 
 # Update the deployment docs with the new environment variables
+
+# Refactor error handling to use a custom exception hierarchy

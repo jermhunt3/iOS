@@ -348,3 +348,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Add a small delay between retries to avoid thundering herd
