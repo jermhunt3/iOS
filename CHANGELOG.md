@@ -609,3 +609,6 @@
 
 ## 2019-04-09
 - Implement fallback to default value when config key is missing
+
+## 2019-04-09
+- Bump version to 1.2.0 and add changelog entry for the new features

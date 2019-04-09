@@ -406,3 +406,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Update the license file and add the new third-party notices
+
+# Improve the setup script to check for required tools before running
