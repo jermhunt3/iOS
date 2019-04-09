@@ -348,3 +348,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Bump version to 1.2.0 and add changelog entry for the new features

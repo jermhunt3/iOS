@@ -606,3 +606,6 @@
 
 ## 2019-03-28
 - Correct the logic that determined whether to use cache or not
+
+## 2019-04-09
+- Implement fallback to default value when config key is missing
