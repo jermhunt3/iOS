@@ -612,3 +612,6 @@
 
 ## 2019-04-09
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+## 2019-04-09
+- Clean up the formatting and run the linter on the changed files
