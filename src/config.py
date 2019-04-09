@@ -354,3 +354,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Implement retry logic for the API client when the remote returns 5xx
