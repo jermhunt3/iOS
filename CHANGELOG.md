@@ -615,3 +615,6 @@
 
 ## 2019-04-09
 - Clean up the formatting and run the linter on the changed files
+
+## 2019-04-17
+- Improve logging so we can trace requests through the pipeline in production
