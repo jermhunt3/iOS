@@ -360,3 +360,5 @@
 # Clean up debug print statements before the release
 
 # Update the contributing guide with the new review process
+
+# Support passing secrets via a separate file for security

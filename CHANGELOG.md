@@ -618,3 +618,6 @@
 
 ## 2019-04-17
 - Improve logging so we can trace requests through the pipeline in production
+
+## 2019-04-17
+- Bump the version and tag the release in the repo

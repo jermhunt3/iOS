@@ -370,3 +370,5 @@
 # Update the deployment docs with the new environment variables
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Adjust the threshold so we only log when it's actually an issue
