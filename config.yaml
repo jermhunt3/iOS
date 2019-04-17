@@ -358,3 +358,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Clean up debug print statements before the release
+
+# Update the contributing guide with the new review process

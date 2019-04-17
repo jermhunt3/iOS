@@ -565,3 +565,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Support loading config from multiple files with later overriding earlier
 
 - Remove the temporary debug endpoint before the release
+
+- Adjust timeout and retry settings based on production observations
