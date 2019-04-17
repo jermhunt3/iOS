@@ -360,3 +360,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Adjust buffer size for the stream reader to reduce memory usage
