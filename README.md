@@ -571,3 +571,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Fix race condition in the cache that could return stale data under load
 
 - Update the license file and add the new third-party notices
+
+- Support environment-specific overrides via separate config files
