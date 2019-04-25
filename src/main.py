@@ -372,3 +372,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Clean up the deprecated alias and point callers to the new name
