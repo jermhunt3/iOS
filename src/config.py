@@ -362,3 +362,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Fix issue where empty input was not validated before passing to the parser
