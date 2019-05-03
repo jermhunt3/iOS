@@ -376,3 +376,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Add a note in the README about the breaking change in 2.0
+
+# Handle the duplicate key case by merging the values instead of failing

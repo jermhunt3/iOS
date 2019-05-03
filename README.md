@@ -575,3 +575,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Support environment-specific overrides via separate config files
 
 - Refactor utils to use a single source of truth for default values
+
+- Simplify the auth flow by using a single token source
