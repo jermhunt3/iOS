@@ -366,3 +366,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Refactor utils to use a single source of truth for default values
+
+# Clean up leftover code from the previous implementation

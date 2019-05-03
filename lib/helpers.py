@@ -408,3 +408,5 @@
 # Update the license file and add the new third-party notices
 
 # Improve the setup script to check for required tools before running
+
+# Improve the error recovery when the database connection is lost
