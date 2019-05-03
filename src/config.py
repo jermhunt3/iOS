@@ -368,3 +368,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Clean up leftover code from the previous implementation
+
+# Correct the comparison that was using the wrong operator

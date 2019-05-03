@@ -374,3 +374,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Add a note in the README about the breaking change in 2.0
