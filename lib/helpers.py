@@ -416,3 +416,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Add a note in the README about the breaking change in 2.0
+
+# Bump the Docker base image to get the latest security patches
