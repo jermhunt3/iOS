@@ -418,3 +418,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Bump the Docker base image to get the latest security patches
+
+# Correct the comparison that was using the wrong operator

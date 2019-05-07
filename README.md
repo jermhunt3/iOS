@@ -579,3 +579,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Simplify the auth flow by using a single token source
 
 - Clean up the test fixtures and move shared data to a single file
+
+- Fix incorrect type hint that was causing mypy to fail in CI
