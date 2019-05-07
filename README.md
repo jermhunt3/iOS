@@ -577,3 +577,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Refactor utils to use a single source of truth for default values
 
 - Simplify the auth flow by using a single token source
+
+- Clean up the test fixtures and move shared data to a single file
