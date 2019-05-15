@@ -621,3 +621,6 @@
 
 ## 2019-04-17
 - Bump the version and tag the release in the repo
+
+## 2019-05-15
+- Simplify the build script by using the same steps for dev and prod
