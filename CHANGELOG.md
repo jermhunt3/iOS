@@ -624,3 +624,6 @@
 
 ## 2019-05-15
 - Simplify the build script by using the same steps for dev and prod
+
+## 2019-05-23
+- Adjust the threshold so we only log when it's actually an issue
