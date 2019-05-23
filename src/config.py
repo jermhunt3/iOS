@@ -370,3 +370,5 @@
 # Clean up leftover code from the previous implementation
 
 # Correct the comparison that was using the wrong operator
+
+# Correct the formula used for calculating the backoff delay
