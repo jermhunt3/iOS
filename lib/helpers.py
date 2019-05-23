@@ -420,3 +420,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Correct the comparison that was using the wrong operator
+
+# Remove redundant check that was already covered by the validator

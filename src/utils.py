@@ -352,3 +352,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Correct the logic that determined whether to use cache or not

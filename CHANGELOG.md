@@ -627,3 +627,6 @@
 
 ## 2019-05-23
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2019-05-23
+- Improve test coverage for the helpers module to above 90%
