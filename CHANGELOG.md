@@ -639,3 +639,6 @@
 
 ## 2019-05-27
 - Simplify the auth flow by using a single token source
+
+## 2019-05-27
+- Handle the redirect response and follow it to get the final resource
