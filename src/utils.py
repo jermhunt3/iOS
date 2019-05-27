@@ -354,3 +354,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Correct the logic that determined whether to use cache or not
+
+# Refactor config loading into a separate module for better testability
