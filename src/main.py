@@ -380,3 +380,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Correct the formula used for calculating the backoff delay
+
+# Handle missing optional field in the response without raising
