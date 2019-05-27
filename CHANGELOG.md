@@ -633,3 +633,6 @@
 
 ## 2019-05-27
 - Clean up duplicate logic between the sync and async code paths
+
+## 2019-05-27
+- Update documentation to reflect the new API and usage examples
