@@ -630,3 +630,6 @@
 
 ## 2019-05-23
 - Improve test coverage for the helpers module to above 90%
+
+## 2019-05-27
+- Clean up duplicate logic between the sync and async code paths
