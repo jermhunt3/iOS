@@ -581,3 +581,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Clean up the test fixtures and move shared data to a single file
 
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+- Improve performance by caching the result of the expensive lookup

@@ -372,3 +372,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Correct the formula used for calculating the backoff delay
+
+# Simplify the CLI by merging the two similar subcommands into one

@@ -636,3 +636,6 @@
 
 ## 2019-05-27
 - Update documentation to reflect the new API and usage examples
+
+## 2019-05-27
+- Simplify the auth flow by using a single token source
