@@ -585,3 +585,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Improve performance by caching the result of the expensive lookup
 
 - Implement proper backoff with jitter for the retry logic
+
+- Correct the docstring to match the actual behavior of the function
