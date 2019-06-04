@@ -376,3 +376,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Clean up leftover code from the previous implementation
+
+# Update the example config with all available options and comments

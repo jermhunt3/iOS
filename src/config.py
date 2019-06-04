@@ -378,3 +378,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Simplify the auth flow by using a single token source
