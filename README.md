@@ -593,3 +593,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Implement a small in-memory cache for the config to avoid re-reading
 
 - Refactor error handling to use a custom exception hierarchy
+
+- Adjust log level for noisy messages that were filling the logs
