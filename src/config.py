@@ -380,3 +380,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Simplify the auth flow by using a single token source
+
+# Add a comment explaining why we disable the linter on this line

@@ -424,3 +424,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Support passing secrets via a separate file for security
+
+# Add integration test that covers the full flow from request to response
