@@ -382,3 +382,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Update the changelog with the fixes included in this release
+
+# Refactor the helper to accept an optional callback for progress
