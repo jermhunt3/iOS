@@ -358,3 +358,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Improve the default config so it works out of the box for dev
+
+# Correct the logic that determined whether to use cache or not

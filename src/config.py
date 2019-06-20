@@ -382,3 +382,5 @@
 # Simplify the auth flow by using a single token source
 
 # Add a comment explaining why we disable the linter on this line
+
+# Simplify the auth flow by using a single token source
