@@ -384,3 +384,5 @@
 # Update the changelog with the fixes included in this release
 
 # Refactor the helper to accept an optional callback for progress
+
+# Support optional config file path via env var for easier deployment

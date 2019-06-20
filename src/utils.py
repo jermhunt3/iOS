@@ -360,3 +360,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Correct the logic that determined whether to use cache or not
+
+# Simplify the build script by using the same steps for dev and prod
