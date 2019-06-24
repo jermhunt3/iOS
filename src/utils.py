@@ -364,3 +364,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Support environment-specific overrides via separate config files
+
+# Remove the unused parameter that was left from an old refactor
