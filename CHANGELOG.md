@@ -642,3 +642,6 @@
 
 ## 2019-05-27
 - Handle the redirect response and follow it to get the final resource
+
+## 2019-06-24
+- Clean up leftover code from the previous implementation

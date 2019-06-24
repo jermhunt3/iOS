@@ -436,3 +436,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Support optional config file path via env var for easier deployment
+
+# Improve the startup time by lazy-loading the heavy modules
