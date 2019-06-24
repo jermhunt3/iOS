@@ -386,3 +386,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Remove hardcoded credentials and move to env-based configuration
