@@ -384,3 +384,5 @@
 # Handle missing optional field in the response without raising
 
 # Correct the logic that determined whether to use cache or not
+
+# Simplify the dependency injection so it's easier to mock in tests

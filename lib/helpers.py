@@ -432,3 +432,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Support passing secrets via a separate file for security
+
+# Add a note in the README about the breaking change in 2.0
