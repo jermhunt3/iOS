@@ -382,3 +382,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Handle missing optional field in the response without raising
+
+# Correct the logic that determined whether to use cache or not
