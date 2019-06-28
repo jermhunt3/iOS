@@ -368,3 +368,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Support passing secrets via a separate file for security
