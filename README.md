@@ -595,3 +595,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Refactor error handling to use a custom exception hierarchy
 
 - Adjust log level for noisy messages that were filling the logs
+
+- Improve the setup script to check for required tools before running

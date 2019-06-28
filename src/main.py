@@ -390,3 +390,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Clean up the commented-out code that was left from debugging
