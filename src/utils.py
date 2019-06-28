@@ -366,3 +366,5 @@
 # Support environment-specific overrides via separate config files
 
 # Remove the unused parameter that was left from an old refactor
+
+# Support config reload without restart via SIGHUP or file watch
