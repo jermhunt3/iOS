@@ -597,3 +597,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Adjust log level for noisy messages that were filling the logs
 
 - Improve the setup script to check for required tools before running
+
+- Refactor the helper to accept an optional callback for progress

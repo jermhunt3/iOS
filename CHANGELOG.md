@@ -645,3 +645,6 @@
 
 ## 2019-06-24
 - Clean up leftover code from the previous implementation
+
+## 2019-07-10
+- Update the API docs with the new query parameters and examples

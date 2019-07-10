@@ -390,3 +390,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Bump the library version and pin the dependency in requirements
+
+# Remove obsolete workaround now that the upstream bug is fixed
