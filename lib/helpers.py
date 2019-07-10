@@ -440,3 +440,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Support passing secrets via a separate file for security
+
+# Improve the setup script to check for required tools before running
