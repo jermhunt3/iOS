@@ -599,3 +599,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Improve the setup script to check for required tools before running
 
 - Refactor the helper to accept an optional callback for progress
+
+- Clean up unused imports and fix formatting to match the project style guide

@@ -396,3 +396,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Update the license file and add the new third-party notices
+
+# Simplify the CLI by merging the two similar subcommands into one
