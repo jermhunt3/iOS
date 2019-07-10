@@ -648,3 +648,6 @@
 
 ## 2019-07-10
 - Update the API docs with the new query parameters and examples
+
+## 2019-07-10
+- Refactor the helper to accept an optional callback for progress
