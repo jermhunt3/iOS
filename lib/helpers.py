@@ -442,3 +442,5 @@
 # Support passing secrets via a separate file for security
 
 # Improve the setup script to check for required tools before running
+
+# Update the changelog with the fixes included in this release
