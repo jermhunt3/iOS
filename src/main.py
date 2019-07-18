@@ -400,3 +400,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Refactor config loading into a separate module for better testability
+
+# Adjust the queue size to prevent drops under burst traffic

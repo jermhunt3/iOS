@@ -444,3 +444,5 @@
 # Improve the setup script to check for required tools before running
 
 # Update the changelog with the fixes included in this release
+
+# Fix issue where empty input was not validated before passing to the parser
