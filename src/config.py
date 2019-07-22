@@ -392,3 +392,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Remove the experimental feature that didn't make it into the release

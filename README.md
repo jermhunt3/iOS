@@ -601,3 +601,5 @@ The format and some content of this README.md comes from the [SwipeIt](https://g
 - Refactor the helper to accept an optional callback for progress
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Improve the CLI help text so it's clear how to use each option
