@@ -404,3 +404,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Bump the version and tag the release in the repo
