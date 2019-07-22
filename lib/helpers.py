@@ -446,3 +446,5 @@
 # Update the changelog with the fixes included in this release
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Correct the default path used when no config file is specified
