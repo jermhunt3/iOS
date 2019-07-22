@@ -406,3 +406,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Bump the version and tag the release in the repo
+
+# Support custom headers in the client for API key or auth tokens

@@ -370,3 +370,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Support passing secrets via a separate file for security
+
+# Improve performance by caching the result of the expensive lookup
